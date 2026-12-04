@@ -1,0 +1,62 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.imagelab"
+4    android:versionCode="2"
+5    android:versionName="2.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+11-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:2:5-76
+11-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:2:22-73
+12    <uses-permission
+12-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:3:5-107
+13        android:name="android.permission.READ_EXTERNAL_STORAGE"
+13-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:3:22-77
+14        android:maxSdkVersion="32" />
+14-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:3:78-104
+15    <uses-permission
+15-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:4:5-108
+16        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+16-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:4:22-78
+17        android:maxSdkVersion="28" />
+17-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:4:79-105
+18
+19    <application
+19-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:5:5-12:19
+20        android:allowBackup="false"
+20-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:5:164-191
+21        android:debuggable="true"
+22        android:extractNativeLibs="false"
+23        android:icon="@drawable/ic_imagelab_logo"
+23-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:5:75-116
+24        android:label="ImageLab"
+24-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:5:50-74
+25        android:roundIcon="@drawable/ic_imagelab_logo"
+25-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:5:117-163
+26        android:supportsRtl="true"
+26-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:5:192-218
+27        android:theme="@style/AppTheme" >
+27-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:5:18-49
+28        <activity
+28-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:6:9-11:20
+29            android:name="com.imagelab.MainActivity"
+29-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:6:19-47
+30            android:exported="true" >
+30-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:6:48-71
+31            <intent-filter>
+31-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:7:13-10:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:8:17-69
+32-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:8:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:9:17-77
+34-->C:\Users\aronn\Downloads\ImageLab_Android\app\src\main\AndroidManifest.xml:9:27-74
+35            </intent-filter>
+36        </activity>
+37    </application>
+38
+39</manifest>

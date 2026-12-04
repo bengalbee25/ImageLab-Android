@@ -1,0 +1,2 @@
+com.imagelab:style/AppTheme = 0x7f020000
+com.imagelab:drawable/ic_imagelab_logo = 0x7f010000

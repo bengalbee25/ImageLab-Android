@@ -1,0 +1,4 @@
+#Sun Nov 29 22:59:55 GMT+06:00 2026
+base.0=C\:\\Users\\aronn\\Downloads\\ImageLab_Android\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex
